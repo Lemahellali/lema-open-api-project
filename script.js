@@ -43,7 +43,6 @@ quoteBtn.addEventListener("click", function(){
 fetch("https://api.adviceslip.com/advice")
   .then(response => response.json())
   .then(data => {
-    document.getElementById("quote").textContent = data.slip.advice;
+    document.getElementById("quoteText").textContent = data.slip.advice;
   });
-
 });
