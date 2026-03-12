@@ -40,12 +40,10 @@ const quoteText = document.getElementById("quoteText");
 
 quoteBtn.addEventListener("click", function(){
 
-fetch("https://api.quotable.io/random")
-.then(response => response.json())
-.then(data => {
-
-quoteText.textContent = data.content;
-
-});
+fetch("https://api.adviceslip.com/advice")
+  .then(response => response.json())
+  .then(data => {
+    document.getElementById("quote").textContent = data.slip.advice;
+  });
 
 });
